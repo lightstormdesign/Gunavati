@@ -1,0 +1,20 @@
+{
+  "kicker": "begin",
+  "title": "Contact & Book",
+  "intro": "I'd love to hear from you. Request a session below, or send me a note with any questions. We can also talk beforehand about whether this experience is a suitable fit for you.",
+  "facts": [
+    { "label": "Where", "value": "In person on Maui, Hawaii. I regularly travel to California, Colorado and other locations around the world, offering in-person sessions." },
+    { "label": "How long", "value": "Please plan to set aside approximately 5–6 hours for your appointment." },
+    { "label": "Investment", "value": "A sliding scale of $333 – $888. You are welcome to offer what you are able to give within that range." },
+    { "label": "Included", "value": "The initial conversation, your guided inner journey, exploration of your prepared questions, time afterward to discuss your experience, and a private recording of your session." }
+  ],
+  "bookingTitle": "Request a Session",
+  "bookingText": "Share where and when you'd like your session, and I'll reply personally to find a time together.",
+  "bookingEmbedUrl": "",
+  "bookingEmbedLabel": "Choose a time",
+  "locations": ["Maui, Hawaii", "California", "Colorado", "Somewhere else"],
+  "contactTitle": "Send a Message",
+  "contactText": "Questions about QHHT, or about whether a session is right for you? Write to me here.",
+  "newsletterTitle": "Stay Connected",
+  "newsletterText": "Receive occasional letters from Gunavati: reflections on consciousness, and where I'll be offering sessions next."
+}

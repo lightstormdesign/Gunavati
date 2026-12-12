@@ -1,0 +1,34 @@
+# Cloudflare static assets: hashed bundles forever; media for a day (then
+# refreshed in the background); the pages themselves always checked.
+/static/*
+  Cache-Control: public, max-age=31536000, immutable
+/images/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/uploads/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/*.pdf
+  Cache-Control: public, max-age=3600
+/index.html
+  Cache-Control: no-cache
+/
+  Cache-Control: no-cache
+/journey
+  Cache-Control: no-cache
+/meet-gunavati
+  Cache-Control: no-cache
+/testimonials
+  Cache-Control: no-cache
+/faq
+  Cache-Control: no-cache
+/book
+  Cache-Control: no-cache
+/preparing-your-questions
+  Cache-Control: no-cache
+/privacy
+  Cache-Control: no-cache
+/admin
+  Cache-Control: no-cache
+/edit
+  Cache-Control: no-cache
+/edit/*
+  Cache-Control: no-cache

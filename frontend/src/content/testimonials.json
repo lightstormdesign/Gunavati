@@ -1,0 +1,10 @@
+{
+  "kicker": "experiences",
+  "title": "Experiences & Testimonials",
+  "intro": "Words from people who have explored their own inner worlds through QHHT.",
+  "items": [
+    { "placeholder": true, "name": "Client name", "place": "", "photo": "", "quote": "PLACEHOLDER: Gunavati's client testimonial goes here. She has testimonials with client photos to send." },
+    { "placeholder": true, "name": "Client name", "place": "", "photo": "", "quote": "PLACEHOLDER: Gunavati's client testimonial goes here." },
+    { "placeholder": true, "name": "Client name", "place": "", "photo": "", "quote": "PLACEHOLDER: Gunavati's client testimonial goes here." }
+  ]
+}

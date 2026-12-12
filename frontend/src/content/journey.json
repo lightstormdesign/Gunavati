@@ -1,0 +1,52 @@
+{
+  "kicker": "a four-part journey",
+  "title": "Your QHHT Journey",
+  "intro": [
+    "Every session is a personalized experience, shaped around your questions, intentions and individual journey.",
+    "I guide you through with patience, compassion and an open, supportive presence."
+  ],
+  "steps": [
+    {
+      "number": "01",
+      "title": "Our Conversation",
+      "symbol": "seed",
+      "body": [
+        "We begin with an extended conversation about your life, personal experiences, health, relationships and the questions you would like to explore.",
+        "This is your opportunity to share your story and identify what feels most meaningful to you."
+      ]
+    },
+    {
+      "number": "02",
+      "title": "The Guided Inner Journey",
+      "symbol": "triangle",
+      "body": [
+        "I guide you into a deeply relaxed state and invite you to explore different experiences and aspects of your consciousness.",
+        "You might encounter memories, symbolic imagery, other perspectives or experiences that hold personal meaning. There is no right or wrong way to experience this process."
+      ]
+    },
+    {
+      "number": "03",
+      "title": "Connecting with Your Higher Self",
+      "symbol": "sriyantra",
+      "body": [
+        "We explore your prepared questions and invite deeper understanding and insight into the areas of your life that matter most.",
+        "This part of the experience offers an opportunity to explore your questions from a broader perspective."
+      ]
+    },
+    {
+      "number": "04",
+      "title": "Integration",
+      "symbol": "flower",
+      "body": [
+        "After the journey, we take time to reflect on your experience, discuss what emerged and consider how the insights might relate and integrate into your everyday life."
+      ]
+    }
+  ],
+  "recordingTitle": "Your Session Recording",
+  "recording": [
+    "You will be given a recording of your session which you can listen to after the session. This is an important part of our process, as it helps you to continue to have deeper awareness and insights over time.",
+    "You can listen as often as you wish. Each time you listen to the recording, new insights are likely to arise. The recording is private, only for you to hear, and will not be shared with anyone else."
+  ],
+  "closingTitle": "Ready to begin?",
+  "closingText": "Sessions are held in person on Maui, and in California, Colorado and other places I travel to."
+}
