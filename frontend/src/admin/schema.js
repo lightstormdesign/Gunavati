@@ -134,10 +134,12 @@ export const PAGES = [
       { key: "kicker", label: "Small label", type: "text" },
       { key: "title", label: "Title", type: "text" },
       { key: "intro", label: "Introduction", type: "textarea" },
+      { key: "featuredQuote", label: "Home page: featured words", type: "textarea", hint: "A short line from one testimonial, shown on the home page." },
+      { key: "featuredName", label: "Home page: featured name", type: "text" },
       {
         key: "items",
         label: "Testimonials",
-        hint: "Delete the placeholder cards once your real testimonials are in.",
+        hint: "Drag to reorder. Add each person's photo when you have it; until then their initials show.",
         type: "items",
         addLabel: "Add testimonial",
         newItem: () => ({ placeholder: false, name: "", place: "", photo: "", quote: "" }),

@@ -30,19 +30,27 @@ Base: the Soleil site (the newest in the Animated World line). It brings the Clo
 - Reduced motion: the world is replaced by a still, and all animation stops.
 - No secrets in the code. All keys go in Cloudflare (see the checklist in `DEPLOY.md`).
 
+## From her intake (added Dec 15)
+
+- **Testimonials:** all six of her clients' testimonials are now live (Amy R., Tapomayi R., Jenn W., Sundew M., Lindsey M., Dana Dharma Devi). She has permission to use their names. They're word for word, apart from one typo fix ("My session was Gunavati was" → "My session with Gunavati was"). Each card shows the person's initials until their photo is added. A short line from Lindsey M. is featured on the Home page.
+- **Colors:** she loves turquoise, teal and gold. Turquoise now runs through the sacred geometry, the cosmic glow, the cards and the hover states, alongside the gold.
+- **Meet Gunavati:** two new chapters in her own words: *My Approach* (the timelessness and future-self bridge, held in a grounded, safe space shaped by her trauma work) and *Who I Love to Work With* (higher dimensions and readiness to look deeply).
+- **Links:** Instagram is confirmed, and Facebook has been added.
+- **Already matched her intake:** the $333–$888 sliding scale, in-person sessions on Maui with travel to CA and CO, and booking by email (the request form).
+- **Kept private:** her phone number is not on the site; she asked for email only.
+
 ## Waiting on Gunavati ⏳
 
 | # | What | Where it goes | Now |
 |---|---|---|---|
-| 1 | **Her exact induction wording** (she offered to send it) | /edit → Opening Journey (`world.json`) | Placeholder lines that follow the induction's shape |
-| 2 | **Testimonials, with client photos and permission** | /edit → Testimonials | 3 cards clearly marked as placeholders. Nothing invented. **Hide or replace before launch.** |
-| 3 | **Booking tool link** (Calendly, Acuity, etc.), if she wants online booking | /edit → Contact & Book → Booking embed link | The request form is used instead |
-| 4 | **Her intake form answers.** The Google Form responses couldn't be read from here, so please export them as CSV | — | The build used her emails and ideas doc |
-| 5 | **Instagram link to confirm**: `instagram.com/gunavatigobbi` was guessed from her artwork's watermark | /edit → Links & Contact | Linked, unconfirmed |
-| 6 | **Footer note wording** (added by us): *"QHHT is a guided exploration of consciousness. It is not a substitute for medical or psychological care."* | /edit → Links & Contact | Live. Please confirm she's happy with it |
-| 7 | **More photos** (Maui, her session space, more portraits) | `frontend/public/images/` | Uses the bamboo portrait, selfie, rainbow and her mandala art (watermark cropped out) |
-| 8 | Session price, length and location details, if she wants them shown | /edit → Contact & Book | General wording only |
-| 9 | Her domain name | `DEPLOY.md` step 5 | — |
+| 1 | **Her exact induction wording** (she offered to send it) | /edit → Opening Journey | Placeholder lines that follow the induction's shape |
+| 2 | **Photos of each testimonial client** (she offered them) | /edit → Testimonials → each person's photo | Initials |
+| 3 | **Approve the two new About chapters**, which were lightly shaped from her intake answers | /edit → Meet Gunavati | Live |
+| 4 | **Footer note wording** (added by us): *"QHHT is a guided exploration of consciousness. It is not a substitute for medical or psychological care."* | /edit → Links & Contact | Live. Please confirm |
+| 5 | **More photos** (Maui, her session space). The intake's photos were the same four we already had | `frontend/public/images/` | Bamboo portrait, selfie, rainbow, mandala art |
+| 6 | The privacy notes document she mentioned ("I have included that in the document that I will send") | — | Not received |
+| 7 | A booking tool later, if she wants one | /edit → Contact & Book → Booking embed link | Email request form, as she asked |
+| 8 | **Domain:** she wants **gunavati.com**. Check it's available and buy it in her name | `DEPLOY.md` step 5 | — |
 
 ## Setup still to do (LightStorm)
 

@@ -1,9 +1,9 @@
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
-import { HOME, JOURNEY, QUESTIONS_PDF, BOOK } from "@/data/site";
+import { HOME, JOURNEY, QUESTIONS_PDF, BOOK, TESTIMONIALS } from "@/data/site";
 import { InductionWorld } from "@/components/site/InductionWorld";
 import { Reveal } from "@/components/site/Reveal";
-import { FlowerOfLife, GeoDivider, SYMBOLS, SeedOfLife, SriYantra } from "@/components/site/Geometry";
+import { FlowerOfLife, GeoDivider, SYMBOLS, SeedOfLife, SriYantra, Vesica } from "@/components/site/Geometry";
 import { NewsletterForm } from "@/components/site/Forms";
 import { Footer } from "@/components/site/Footer";
 
@@ -65,7 +65,7 @@ export default function Home() {
             <div className="absolute -inset-6 text-[var(--g-gold)] opacity-25" aria-hidden>
               <SriYantra className="spin-slower h-full w-full" strokeWidth={0.4} />
             </div>
-            <div className="relative overflow-hidden rounded-t-full border border-[var(--g-line)] shadow-[0_40px_120px_-40px_rgba(122,108,192,0.6)]">
+            <div className="relative overflow-hidden rounded-t-full border border-[var(--g-line)] shadow-[0_40px_120px_-40px_rgba(24,140,152,0.6)]">
               <img
                 src="/images/gunavati-rainbow-1040.webp"
                 srcSet="/images/gunavati-rainbow-640.webp 640w, /images/gunavati-rainbow-1040.webp 1040w"
@@ -123,6 +123,22 @@ export default function Home() {
         </div>
       </section>
 
+      {/* In her clients' words */}
+      {TESTIMONIALS.featuredQuote && (
+        <section className="px-6 py-16" aria-label="From a client">
+          <Reveal className="mx-auto max-w-3xl text-center">
+            <Vesica className="mx-auto h-10 w-10 text-[var(--g-teal)]" strokeWidth={1.2} />
+            <blockquote className="font-display mt-6 text-[1.9rem] leading-snug text-white/90 md:text-[2.5rem]">
+              “{TESTIMONIALS.featuredQuote}”
+            </blockquote>
+            <p className="font-caps mt-5 text-[0.66rem] text-[var(--g-gold)]">{TESTIMONIALS.featuredName}</p>
+            <Link to="/testimonials" className="btn-ghost mt-8">
+              Read More Experiences <ArrowRight size={16} />
+            </Link>
+          </Reveal>
+        </section>
+      )}
+
       {/* Preparing + Begin */}
       <section className="px-6 py-20" aria-labelledby="begin">
         <div className="mx-auto grid max-w-6xl gap-6 md:grid-cols-2">
@@ -139,7 +155,7 @@ export default function Home() {
               </a>
             </div>
           </Reveal>
-          <Reveal delay={0.1} className="relative overflow-hidden rounded-3xl border border-[var(--g-gold)]/30 p-8 md:p-10" style={{ background: "linear-gradient(150deg, rgba(227,192,127,0.18), rgba(122,108,192,0.18) 60%, rgba(11,13,31,0.4))" }}>
+          <Reveal delay={0.1} className="relative overflow-hidden rounded-3xl border border-[var(--g-gold)]/30 p-8 md:p-10" style={{ background: "linear-gradient(150deg, rgba(227,192,127,0.18), rgba(24,140,152,0.18) 60%, rgba(11,13,31,0.4))" }}>
             <p className="font-caps text-[0.62rem] text-[var(--g-gold)]">begin</p>
             <h2 id="begin" className="font-display mt-3 text-[2rem] leading-tight">
               Book a Session

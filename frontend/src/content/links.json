@@ -2,7 +2,14 @@
   "contactEmail": "gunavatidevi@gmail.com",
   "location": "Maui, Hawaii",
   "socials": [
-    { "label": "Instagram", "href": "https://www.instagram.com/gunavatigobbi/" }
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/gunavatigobbi/"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://www.facebook.com/profile.php?id=61552872706447"
+    }
   ],
   "footerLine": "Return to Source. Remember Yourself.",
   "footerNote": "QHHT is a guided exploration of consciousness. It is not a substitute for medical or psychological care."

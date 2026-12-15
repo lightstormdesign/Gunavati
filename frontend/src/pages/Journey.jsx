@@ -41,7 +41,7 @@ export default function Journey() {
       </ol>
 
       <section className="mx-auto max-w-3xl px-6 py-12">
-        <Reveal className="relative overflow-hidden rounded-3xl border border-[var(--g-gold)]/30 p-8 md:p-12" style={{ background: "linear-gradient(150deg, rgba(227,192,127,0.14), rgba(122,108,192,0.16) 60%, rgba(11,13,31,0.5))" }}>
+        <Reveal className="relative overflow-hidden rounded-3xl border border-[var(--g-gold)]/30 p-8 md:p-12" style={{ background: "linear-gradient(150deg, rgba(227,192,127,0.14), rgba(24,140,152,0.16) 60%, rgba(11,13,31,0.5))" }}>
           <div className="flex items-center gap-3 text-[var(--g-gold)]">
             <Mic size={20} strokeWidth={1.5} />
             <p className="font-caps text-[0.66rem]">included in every session</p>

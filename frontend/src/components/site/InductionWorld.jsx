@@ -124,23 +124,23 @@ const Hero = ({ heroRef, still = false }) => (
 const Cosmos = ({ geoRef, nebulaRef, starsRef, still }) => (
   <>
     <div ref={nebulaRef} className={`absolute inset-0 ${still ? "" : "opacity-0"}`} aria-hidden>
-      <div className="absolute -left-[25%] top-[5%] h-[80vmax] w-[80vmax] rounded-full" style={{ background: "radial-gradient(circle, rgba(122,108,192,0.42), rgba(122,108,192,0) 62%)" }} />
-      <div className="absolute -right-[30%] top-[30%] h-[70vmax] w-[70vmax] rounded-full" style={{ background: "radial-gradient(circle, rgba(124,198,189,0.28), rgba(124,198,189,0) 62%)" }} />
-      <div className="absolute left-[55%] top-[8%] h-[30vmax] w-[30vmax] rounded-full" style={{ background: "radial-gradient(circle, rgba(231,183,200,0.3), rgba(231,183,200,0) 65%)" }} />
+      <div className="absolute -left-[25%] top-[5%] h-[80vmax] w-[80vmax] rounded-full" style={{ background: "radial-gradient(circle, rgba(24,140,152,0.42), rgba(24,140,152,0) 62%)" }} />
+      <div className="absolute -right-[30%] top-[30%] h-[70vmax] w-[70vmax] rounded-full" style={{ background: "radial-gradient(circle, rgba(64,208,198,0.28), rgba(64,208,198,0) 62%)" }} />
+      <div className="absolute left-[55%] top-[8%] h-[30vmax] w-[30vmax] rounded-full" style={{ background: "radial-gradient(circle, rgba(163,235,227,0.3), rgba(163,235,227,0) 65%)" }} />
       {/* a small spiral galaxy */}
-      <div className="absolute left-[12%] top-[14%] h-24 w-40 rotate-[-24deg] rounded-[50%] opacity-70 md:h-32 md:w-56" style={{ background: "radial-gradient(ellipse, rgba(255,240,215,0.9) 0%, rgba(231,183,200,0.35) 18%, rgba(122,108,192,0.18) 45%, rgba(122,108,192,0) 70%)" }} />
+      <div className="absolute left-[12%] top-[14%] h-24 w-40 rotate-[-24deg] rounded-[50%] opacity-70 md:h-32 md:w-56" style={{ background: "radial-gradient(ellipse, rgba(255,240,215,0.9) 0%, rgba(163,235,227,0.35) 18%, rgba(24,140,152,0.18) 45%, rgba(24,140,152,0) 70%)" }} />
     </div>
     <div ref={starsRef} className={`absolute inset-0 ${still ? "" : "opacity-0"}`}>
       <Starfield density={0.00022} seed={5} twinklers={18} />
     </div>
     <div ref={geoRef} className={`absolute inset-0 text-[var(--g-gold)] ${still ? "opacity-40" : "opacity-0"}`} aria-hidden>
-      <div className="absolute left-1/2 top-1/2 h-[118vmin] w-[118vmin] -translate-x-1/2 -translate-y-1/2 opacity-40">
+      <div className="absolute left-1/2 top-1/2 h-[118vmin] w-[118vmin] -translate-x-1/2 -translate-y-1/2 text-[var(--g-teal)] opacity-45">
         <FlowerOfLife className="spin-slow h-full w-full" strokeWidth={0.32} />
       </div>
       <div className="absolute -left-[14vmin] top-[6%] h-[46vmin] w-[46vmin] opacity-50 md:left-[4%]">
         <SriYantra className="spin-slower h-full w-full" strokeWidth={0.45} />
       </div>
-      <div className="absolute -right-[12vmin] bottom-[6%] h-[42vmin] w-[42vmin] opacity-50 md:right-[5%]">
+      <div className="absolute -right-[12vmin] bottom-[6%] h-[42vmin] w-[42vmin] text-[var(--g-teal-light)] opacity-50 md:right-[5%]">
         <LakshmiYantra className="spin-slow h-full w-full" strokeWidth={0.45} />
       </div>
     </div>
@@ -437,7 +437,7 @@ function MovingWorld() {
         {/* the portal */}
         <div ref={r.portal} className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center">
           <div className="relative h-[min(64vw,40vh)] w-[min(64vw,40vh)]">
-            <div className="breathe absolute inset-[-18%] rounded-full" style={{ background: "radial-gradient(circle, rgba(245,225,180,0.35), rgba(122,108,192,0.18) 45%, rgba(11,13,31,0) 70%)" }} />
+            <div className="breathe absolute inset-[-18%] rounded-full" style={{ background: "radial-gradient(circle, rgba(245,225,180,0.35), rgba(24,140,152,0.18) 45%, rgba(11,13,31,0) 70%)" }} />
             <img src="/images/gunavati-mandala-720.webp" srcSet="/images/gunavati-mandala-360.webp 360w, /images/gunavati-mandala-720.webp 720w" sizes="(max-width: 768px) 64vw, 40vh" alt="" className="spin-slower relative h-full w-full rounded-full" fetchpriority="high" />
           </div>
           <p className="font-caps mt-10 text-[0.62rem] text-[var(--g-gold)] md:text-[0.7rem]">Gunavati · QHHT</p>
@@ -459,7 +459,7 @@ function MovingWorld() {
           {WORLD.skipLabel}
         </button>
         <div className="absolute inset-x-0 bottom-0 h-[2px] bg-white/10 transition-opacity duration-500" style={{ opacity: 0 }} aria-hidden>
-          <div ref={r.progress} className="h-full origin-left bg-gradient-to-r from-[var(--g-gold)] to-[var(--g-rose)]" style={{ transform: "scaleX(0)" }} />
+          <div ref={r.progress} className="h-full origin-left bg-gradient-to-r from-[var(--g-gold)] to-[var(--g-teal)]" style={{ transform: "scaleX(0)" }} />
         </div>
       </div>
     </section>

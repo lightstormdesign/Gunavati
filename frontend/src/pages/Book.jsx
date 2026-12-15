@@ -54,7 +54,7 @@ export default function Book() {
               <ContactForm />
             </div>
           </Reveal>
-          <Reveal delay={0.12} className="rounded-3xl border border-[var(--g-gold)]/30 p-6 md:p-8" style={{ background: "linear-gradient(150deg, rgba(227,192,127,0.14), rgba(122,108,192,0.16) 60%, rgba(11,13,31,0.5))" }}>
+          <Reveal delay={0.12} className="rounded-3xl border border-[var(--g-gold)]/30 p-6 md:p-8" style={{ background: "linear-gradient(150deg, rgba(227,192,127,0.14), rgba(24,140,152,0.16) 60%, rgba(11,13,31,0.5))" }}>
             <h2 className="font-display text-[1.9rem] leading-tight">{BOOK.newsletterTitle}</h2>
             <p className="mt-3 text-white/75">{BOOK.newsletterText}</p>
             <div className="mt-6">

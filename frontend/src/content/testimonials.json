@@ -2,9 +2,44 @@
   "kicker": "experiences",
   "title": "Experiences & Testimonials",
   "intro": "Words from people who have explored their own inner worlds through QHHT.",
+  "featuredQuote": "It's such an incredible process to get to the heart of your own deepest wisdom.",
+  "featuredName": "Lindsey M.",
   "items": [
-    { "placeholder": true, "name": "Client name", "place": "", "photo": "", "quote": "PLACEHOLDER: Gunavati's client testimonial goes here. She has testimonials with client photos to send." },
-    { "placeholder": true, "name": "Client name", "place": "", "photo": "", "quote": "PLACEHOLDER: Gunavati's client testimonial goes here." },
-    { "placeholder": true, "name": "Client name", "place": "", "photo": "", "quote": "PLACEHOLDER: Gunavati's client testimonial goes here." }
+    {
+      "name": "Amy R.",
+      "place": "",
+      "photo": "",
+      "quote": "My session with Gunavati was incredibly profound and insightful. I felt so supported, held and trusted in accessing my own intelligence and intuition about my life. Gunavati was an exceptional ally for holding a gentle, nurturing and clear space for me to drop into myself deeply. I highly recommend sessions with her, they are so empowering."
+    },
+    {
+      "name": "Tapomayi R.",
+      "place": "",
+      "photo": "",
+      "quote": "The session was truly fascinating. Gunavati was a great facilitator. Her voice was really peaceful and helped me get into a very calm and restful state. I have never experienced something like this and I’m truly amazed on how the energy was shifting inside of me. It felt like a true healing experience. It felt like I was manifesting from the core of my being, it was interesting to get in touch with my higher self, and the guidance provided was just perfect feeling safe and secured. Also, she was very patient understanding and gentle all throughout the process. I will cherish this experience in my heart forever."
+    },
+    {
+      "name": "Jenn W.",
+      "place": "",
+      "photo": "",
+      "quote": "I received a session with Gunavati last week which is still unfolding for me. I felt extremely seen and safe with her and was able to let go into the process. Her care and empathy as well as skill facilitating allowed profound insights for me. In ways I was looking for a deep connection with myself and the ability to self source my magic and light. Through this process I ended up with two very powerful tools to work with which I am excited to practice on a daily basis. I appreciate there is a recording which I can use to ground in my new found awareness. I encourage anyone looking for deeper meaning with themselves to take this journey with her and learn what you have in your own wisdom treasure chest."
+    },
+    {
+      "name": "Sundew M.",
+      "place": "",
+      "photo": "",
+      "quote": "Do you have questions that seem unanswerable in your current state of awareness? Gunavati can help you access your higher consciousness wisdom with her skillful QHHT sessions. Rest assured that she will do it with impeccable compassion and presence."
+    },
+    {
+      "name": "Lindsey M.",
+      "place": "",
+      "photo": "",
+      "quote": "I had an incredible QHHT session with Gunavati! I immediately felt so safe with her, and I never felt judged at all while sharing my life story or during the hypnosis part of the session. She holds such a sweet and caring space, and she is a total natural at guiding the whole session. She is truly gifted in this. My session brought through very potent, clear, and direct information that was helpful, fascinating, and totally wild in the best way! It's such an incredible process to get to the heart of your own deepest wisdom. I highly recommend it to anyone seeking healing, clarity, insights, or guidance."
+    },
+    {
+      "name": "Dana Dharma Devi",
+      "place": "",
+      "photo": "",
+      "quote": "I found Gunavati's direction and support highly beneficial. As a breathwork facilitator with decades of experience, I have rarely encountered someone who held such a patient, loving, and compassionate space for me to share my entire story and feel so deeply heard. I would highly recommend Gunavati's work in the field of healing and transformation."
+    }
   ]
 }

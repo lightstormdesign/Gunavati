@@ -9,9 +9,11 @@
   --g-night: #0b0d1f;
   --g-indigo: #161a3d;
   --g-indigo-2: #232858;
-  --g-violet: #7a6cc0;
+  --g-violet: #1f8f99; /* deep teal (kept name for old references) */
   --g-rose: #e7b7c8;
-  --g-teal: #7cc6bd;
+  --g-teal: #40d0c6; /* turquoise: her favourite, with teal and gold */
+  --g-teal-light: #a3ebe3;
+  --g-teal-deep: #137a84;
   --g-gold: #e3c07f;
   --g-gold-light: #f5e1b4;
   --g-gold-deep: #b98d45;
@@ -92,7 +94,7 @@ body {
   color: var(--g-gold);
 }
 .text-gold-gradient {
-  background: linear-gradient(100deg, var(--g-gold-light), var(--g-gold) 45%, var(--g-rose) 100%);
+  background: linear-gradient(100deg, var(--g-gold-light), var(--g-gold) 45%, var(--g-teal-light) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -161,14 +163,14 @@ body {
   transition: border-color 0.4s ease, background 0.4s ease;
 }
 .btn-ghost:hover {
-  border-color: rgba(227, 192, 127, 0.7);
+  border-color: rgba(64, 208, 198, 0.75);
   background: rgba(22, 26, 61, 0.6);
 }
 
 /* A soft glass card for text over the cosmic backdrop. */
 .glass {
-  background: linear-gradient(160deg, rgba(35, 40, 88, 0.55), rgba(11, 13, 31, 0.6));
-  border: 1px solid rgba(227, 192, 127, 0.16);
+  background: linear-gradient(160deg, rgba(24, 58, 84, 0.5), rgba(11, 13, 31, 0.62));
+  border: 1px solid rgba(64, 208, 198, 0.18);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
 }

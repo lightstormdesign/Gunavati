@@ -6,8 +6,10 @@ import { Reveal } from "@/components/site/Reveal";
 import { Vesica } from "@/components/site/Geometry";
 import { Footer } from "@/components/site/Footer";
 
-// Her client testimonials, each with the person's photo. Until she sends
-// them, the cards are clearly marked placeholders (never invented words).
+// Her clients' own words (shared with their permission). A photo shows
+// when one is added in the editor; until then, their initials.
+const initials = (name = "") =>
+  name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
 export default function Testimonials() {
   const items = TESTIMONIALS.items || [];
   return (
@@ -26,8 +28,8 @@ export default function Testimonials() {
                   {t.photo ? (
                     <img src={t.photo} alt={t.name} loading="lazy" className="h-14 w-14 rounded-full border border-[var(--g-gold)]/40 object-cover" />
                   ) : (
-                    <div className="flex h-14 w-14 items-center justify-center rounded-full border border-dashed border-[var(--g-gold)]/40 text-[0.55rem] uppercase tracking-widest text-white/40" aria-hidden>
-                      photo
+                    <div className="font-display flex h-14 w-14 items-center justify-center rounded-full border border-[var(--g-teal)]/50 bg-[var(--g-teal)]/10 text-lg text-[var(--g-teal-light)]" aria-hidden>
+                      {initials(t.name)}
                     </div>
                   )}
                   <div>

@@ -5,7 +5,7 @@ A plain-English walkthrough. Everything runs on **her own Cloudflare account**, 
 You'll need:
 - a Cloudflare account (free) at dash.cloudflare.com
 - access to the GitHub repo `lightstormdesign/Gunavati`
-- her domain name, and the login for wherever it was bought
+- her domain, **gunavati.com** (what she asked for), and the login for wherever it was bought. If she doesn't own it yet, Cloudflare sells domains at cost: **Domain Registration → Register Domains**. Buying it there means DNS is already set up for step 5.
 
 ---
 
