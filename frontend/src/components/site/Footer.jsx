@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { BOOK, BOOK_LINK, LINKS, NAV_LINKS } from "@/data/site";
+import { BOOK, BOOK_LINK, LINKS, MORE_LINKS, NAV_LINKS } from "@/data/site";
 import { FlowerOfLife } from "@/components/site/Geometry";
 import { NewsletterForm } from "@/components/site/Forms";
 
@@ -31,7 +31,7 @@ export const Footer = () => (
         <div>
           <p className="font-caps text-[0.62rem] text-[var(--g-gold)]">Explore</p>
           <ul className="mt-4 space-y-2.5">
-            {[...NAV_LINKS, BOOK_LINK].map((l) => (
+            {[...NAV_LINKS, ...MORE_LINKS, BOOK_LINK].map((l) => (
               <li key={l.to}>
                 <Link to={l.to} className="text-sm text-white/70 hover:text-white">
                   {l.long || l.label}

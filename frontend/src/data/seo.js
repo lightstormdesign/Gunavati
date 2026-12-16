@@ -11,6 +11,16 @@ export const PAGE_SEO = {
     description:
       "Quantum Healing Hypnosis Technique (QHHT) sessions with Gunavati on Maui, Hawaii, and while traveling. Explore the deeper wisdom within you and connect with your Higher Self.",
   },
+  "/what-is-qhht": {
+    title: "What is QHHT? Quantum Healing Hypnosis Explained · Gunavati",
+    description:
+      "QHHT is a deeply relaxing, guided hypnosis session in which you connect with your Higher Self to explore the questions that matter most. How it works, where it comes from, and who it's for.",
+  },
+  "/session": {
+    title: "The Higher Self Session · QHHT with Gunavati on Maui",
+    description:
+      "A 5–6 hour, in-person QHHT session on Maui: your life-story conversation, the guided journey, time with your Higher Self, integration and a private recording. Sliding scale $333–$888.",
+  },
   "/journey": {
     title: "Your QHHT Journey · Gunavati",
     description:

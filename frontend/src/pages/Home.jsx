@@ -1,9 +1,9 @@
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
-import { HOME, JOURNEY, QUESTIONS_PDF, BOOK, TESTIMONIALS } from "@/data/site";
+import { HOME, JOURNEY, OFFER, QHHT, QUESTIONS_PDF, BOOK, TESTIMONIALS } from "@/data/site";
 import { InductionWorld } from "@/components/site/InductionWorld";
 import { Reveal } from "@/components/site/Reveal";
-import { FlowerOfLife, GeoDivider, SYMBOLS, SeedOfLife, SriYantra, Vesica } from "@/components/site/Geometry";
+import { SYMBOLS, SeedOfLife, SriYantra, Vesica } from "@/components/site/Geometry";
 import { NewsletterForm } from "@/components/site/Forms";
 import { Footer } from "@/components/site/Footer";
 
@@ -12,93 +12,15 @@ export default function Home() {
     <main id="main">
       <InductionWorld />
 
-      {/* What is QHHT */}
-      <section className="relative px-6 pb-20 pt-24 md:pt-32" aria-labelledby="what-is">
-        <div className="mx-auto max-w-3xl">
-          <Reveal className="text-center">
-            <p className="font-caps text-[0.66rem] text-[var(--g-gold)]">Quantum Healing Hypnosis Technique</p>
-            <h2 id="what-is" className="font-display mt-4 text-[2.6rem] leading-tight md:text-[3.6rem]">
-              {HOME.whatIsTitle}
-            </h2>
-            <GeoDivider symbol={SeedOfLife} className="mt-7" />
-          </Reveal>
-          <div className="prose-g mt-10 space-y-5">
-            {HOME.whatIs.map((para, i) => (
-              <Reveal key={i} delay={0.05}>
-                <p className={i === 3 ? "font-display !text-[1.6rem] !leading-snug !text-[var(--g-gold-light)] md:!text-[1.9rem]" : ""}>{para}</p>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Anything you wish to explore */}
-      <section className="relative overflow-hidden px-6 py-20" aria-labelledby="explore">
-        <div className="pointer-events-none absolute left-1/2 top-1/2 h-[760px] w-[760px] -translate-x-1/2 -translate-y-1/2 text-[var(--g-gold)] opacity-[0.08]" aria-hidden>
-          <FlowerOfLife className="spin-slow h-full w-full" strokeWidth={0.4} />
-        </div>
-        <div className="relative mx-auto max-w-4xl text-center">
-          <Reveal>
-            <h2 id="explore" className="font-display text-[2rem] leading-tight md:text-[2.8rem]">
-              {HOME.exploreTitle}
-            </h2>
-          </Reveal>
-          <Reveal delay={0.1}>
-            <ul className="mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-3">
-              {HOME.exploreTopics.map((t) => (
-                <li key={t} className="glass rounded-full px-5 py-2.5 text-[0.95rem] text-white/85">
-                  {t}
-                </li>
-              ))}
-            </ul>
-          </Reveal>
-          <Reveal delay={0.15}>
-            <p className="font-script mx-auto mt-12 max-w-2xl text-[1.35rem] leading-relaxed text-white/85 md:text-[1.6rem]">{HOME.whatIsClosing}</p>
-          </Reveal>
-        </div>
-      </section>
-
-      {/* Meet Gunavati */}
-      <section className="px-6 py-20" aria-labelledby="meet">
-        <div className="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-2 md:gap-16">
-          <Reveal className="relative mx-auto w-full max-w-md">
-            <div className="absolute -inset-6 text-[var(--g-gold)] opacity-25" aria-hidden>
-              <SriYantra className="spin-slower h-full w-full" strokeWidth={0.4} />
-            </div>
-            <div className="relative overflow-hidden rounded-t-full border border-[var(--g-line)] shadow-[0_40px_120px_-40px_rgba(24,140,152,0.6)]">
-              <img
-                src="/images/gunavati-rainbow-1040.webp"
-                srcSet="/images/gunavati-rainbow-640.webp 640w, /images/gunavati-rainbow-1040.webp 1040w"
-                sizes="(max-width: 768px) 90vw, 448px"
-                alt={HOME.meetPhotoAlt}
-                loading="lazy"
-                width="1040"
-                height="1036"
-                className="aspect-[4/5] w-full object-cover object-[50%_35%]"
-              />
-            </div>
-          </Reveal>
-          <Reveal delay={0.1}>
-            <p className="font-caps text-[0.66rem] text-[var(--g-gold)]">{HOME.meetKicker}</p>
-            <h2 id="meet" className="font-display mt-3 text-[2.6rem] leading-tight md:text-[3.4rem]">
-              {HOME.meetTitle}
-            </h2>
-            <p className="mt-6 text-[1.08rem] leading-[1.85] text-[var(--g-muted)]">{HOME.meetText}</p>
-            <Link to="/meet-gunavati" className="btn-ghost mt-8">
-              {HOME.meetButton} <ArrowRight size={16} />
-            </Link>
-          </Reveal>
-        </div>
-      </section>
-
-      {/* Your journey, in brief */}
-      <section className="px-6 py-20" aria-labelledby="journey-teaser">
+      {/* QHHT in brief: what it is, how it unfolds, where to go next */}
+      <section className="px-6 pb-16 pt-24 md:pt-28" aria-labelledby="brief">
         <div className="mx-auto max-w-6xl">
-          <Reveal className="text-center">
-            <h2 id="journey-teaser" className="font-display text-[2.4rem] leading-tight md:text-[3.2rem]">
-              {HOME.journeyTeaserTitle}
+          <Reveal className="mx-auto max-w-3xl text-center">
+            <p className="font-caps text-[0.66rem] text-[var(--g-gold)]">{HOME.briefKicker}</p>
+            <h2 id="brief" className="font-display mt-4 text-[2.4rem] leading-tight md:text-[3.4rem]">
+              {HOME.briefTitle}
             </h2>
-            <p className="mx-auto mt-4 max-w-xl text-white/70">{HOME.journeyTeaserText}</p>
+            <p className="mx-auto mt-6 max-w-2xl text-[1.12rem] leading-relaxed text-white/80 md:text-[1.25rem]">{QHHT.oneLine}</p>
           </Reveal>
           <ol className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {JOURNEY.steps.map((s, i) => {
@@ -115,9 +37,45 @@ export default function Home() {
               );
             })}
           </ol>
-          <Reveal className="mt-10 text-center">
-            <Link to="/journey" className="btn-ghost">
-              Explore Your QHHT Journey <ArrowRight size={16} />
+          <Reveal className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <Link to="/what-is-qhht" className="btn-gold">
+              {HOME.briefButton} <ArrowRight size={16} />
+            </Link>
+            <Link to="/session" className="btn-ghost">
+              {OFFER.name}
+            </Link>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* Meet Gunavati */}
+      <section className="px-6 py-20" aria-labelledby="meet">
+        <div className="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-2 md:gap-16">
+          <Reveal className="relative mx-auto w-full max-w-md">
+            <div className="absolute -inset-6 text-[var(--g-gold)] opacity-25" aria-hidden>
+              <SriYantra className="spin-slower h-full w-full" strokeWidth={0.4} />
+            </div>
+            <div className="relative overflow-hidden rounded-t-full border border-[var(--g-line)] shadow-[0_40px_120px_-40px_rgba(24,140,152,0.6)]">
+              <img
+                src="/images/gunavati-bamboo-1200.webp"
+                srcSet="/images/gunavati-bamboo-700.webp 700w, /images/gunavati-bamboo-1200.webp 1200w"
+                sizes="(max-width: 768px) 90vw, 448px"
+                alt={HOME.meetPhotoAlt}
+                loading="lazy"
+                width="1200"
+                height="1815"
+                className="aspect-[4/5] w-full object-cover object-[50%_25%]"
+              />
+            </div>
+          </Reveal>
+          <Reveal delay={0.1}>
+            <p className="font-caps text-[0.66rem] text-[var(--g-gold)]">{HOME.meetKicker}</p>
+            <h2 id="meet" className="font-display mt-3 text-[2.6rem] leading-tight md:text-[3.4rem]">
+              {HOME.meetTitle}
+            </h2>
+            <p className="mt-6 text-[1.08rem] leading-[1.85] text-[var(--g-muted)]">{HOME.meetText}</p>
+            <Link to="/meet-gunavati" className="btn-ghost mt-8">
+              {HOME.meetButton} <ArrowRight size={16} />
             </Link>
           </Reveal>
         </div>
@@ -155,16 +113,30 @@ export default function Home() {
               </a>
             </div>
           </Reveal>
-          <Reveal delay={0.1} className="relative overflow-hidden rounded-3xl border border-[var(--g-gold)]/30 p-8 md:p-10" style={{ background: "linear-gradient(150deg, rgba(227,192,127,0.18), rgba(24,140,152,0.18) 60%, rgba(11,13,31,0.4))" }}>
-            <p className="font-caps text-[0.62rem] text-[var(--g-gold)]">begin</p>
-            <h2 id="begin" className="font-display mt-3 text-[2rem] leading-tight">
-              Book a Session
+          <Reveal delay={0.1} className="relative overflow-hidden rounded-3xl border border-[var(--g-gold)]/40 p-8 md:p-10" style={{ background: "linear-gradient(150deg, rgba(227,192,127,0.2), rgba(24,140,152,0.2) 60%, rgba(11,13,31,0.4))" }}>
+            <div className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 text-[var(--g-gold)] opacity-20" aria-hidden>
+              <SriYantra className="spin-slower h-full w-full" strokeWidth={0.5} />
+            </div>
+            <p className="font-caps relative text-[0.62rem] text-[var(--g-gold)]">{HOME.offerKicker}</p>
+            <h2 id="begin" className="font-display relative mt-3 text-[2.2rem] leading-tight">
+              {OFFER.name}
             </h2>
-            <p className="mt-4 text-white/75">{BOOK.facts[0].value}</p>
-            <p className="mt-2 text-white/75">{BOOK.facts[2].value}</p>
-            <Link to="/book" className="btn-gold mt-7">
-              Contact & Book
-            </Link>
+            <p className="relative mt-4 text-white/80">{OFFER.promise}</p>
+            <ul className="relative mt-5 space-y-1.5 text-[0.95rem] text-white/75">
+              {(OFFER.heroFacts || []).map((f) => (
+                <li key={f} className="flex items-center gap-2">
+                  <span className="h-1 w-1 rounded-full bg-[var(--g-teal)]" aria-hidden /> {f}
+                </li>
+              ))}
+            </ul>
+            <div className="relative mt-7 flex flex-wrap gap-3">
+              <Link to="/session" className="btn-gold">
+                {HOME.offerButton}
+              </Link>
+              <Link to="/book#request" className="btn-ghost">
+                Book
+              </Link>
+            </div>
           </Reveal>
         </div>
       </section>

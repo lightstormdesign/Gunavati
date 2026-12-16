@@ -1,0 +1,88 @@
+{
+  "kicker": "the session",
+  "name": "The Higher Self Session",
+  "promise": "One deeply relaxing, guided day to explore the questions that matter most, with the wisest part of you.",
+  "heroFacts": [
+    "In person on Maui, and when I travel",
+    "About 5–6 hours, unhurried",
+    "Sliding scale $333 – $888"
+  ],
+  "primaryCta": "Book Your Session",
+  "secondaryCta": "Talk With Me First",
+  "outcomesTitle": "What you walk away with",
+  "outcomes": [
+    "New insight into the questions you've been carrying: purpose, relationships, health, patterns, direction.",
+    "A direct, personal experience of your Higher Self and your own inner wisdom.",
+    "A fresh perspective on recurring patterns and the beliefs that have been limiting you.",
+    "A private recording of your whole session, to return to as your insights keep unfolding."
+  ],
+  "stackTitle": "Everything included",
+  "stackText": "From the moment you book until long after you go home.",
+  "stack": [
+    {
+      "symbol": "hexagram",
+      "when": "Before",
+      "title": "Your question guide",
+      "text": "A printable guide to help you prepare meaningful questions for your session, with examples for every area of life."
+    },
+    {
+      "symbol": "seed",
+      "when": "Part 1",
+      "title": "Our conversation",
+      "text": "An extended conversation about your life, experiences, health, relationships and the questions you'd like to explore. Your opportunity to share your story and be deeply heard."
+    },
+    {
+      "symbol": "triangle",
+      "when": "Part 2",
+      "title": "The guided inner journey",
+      "text": "I guide you into a deeply relaxed state to explore different experiences and aspects of your consciousness. There is no right or wrong way to experience it."
+    },
+    {
+      "symbol": "sriyantra",
+      "when": "Part 3",
+      "title": "Time with your Higher Self",
+      "text": "We explore your prepared questions and invite deeper understanding and insight into the areas of your life that matter most."
+    },
+    {
+      "symbol": "flower",
+      "when": "Part 4",
+      "title": "Integration",
+      "text": "Afterward, we reflect on your experience, discuss what emerged and consider how the insights relate to your everyday life."
+    },
+    {
+      "symbol": "lotus",
+      "when": "After",
+      "title": "Your private recording",
+      "text": "Your whole session, recorded for you alone and never shared. Each time you listen, new insights are likely to arise."
+    }
+  ],
+  "proofTitle": "In their words",
+  "proofNames": [
+    "Amy R.",
+    "Lindsey M.",
+    "Dana Dharma Devi"
+  ],
+  "priceTitle": "Your investment",
+  "priceRange": "$333 – $888",
+  "priceNote": "A sliding scale. You are welcome to offer what you are able to give within that range.",
+  "priceButton": "Book Your Session",
+  "forTitle": "This is for you if…",
+  "forList": [
+    "You're looking to heal and connect with your Higher Self.",
+    "You have questions that seem unanswerable in your current state of awareness.",
+    "You're curious about past lives, other worlds and the higher dimensions of who you are.",
+    "You feel ready to look deeply at yourself and are open to shifting patterns and beliefs that are limiting."
+  ],
+  "notForTitle": "It may not be the right fit if…",
+  "notForList": [
+    "You're looking for someone else to hand you the answers. In QHHT, the wisdom comes from you.",
+    "You're not ready to look honestly at your patterns and beliefs right now.",
+    "You need medical or psychological care. QHHT is not a substitute for it."
+  ],
+  "talkTitle": "Not sure yet? Let's talk first.",
+  "talkText": "We can talk beforehand about whether this experience is a suitable fit for you. Send me a note with any questions. I reply personally.",
+  "talkButton": "Send Me a Message",
+  "whereTitle": "Where",
+  "finalTitle": "Your Higher Self has been waiting to talk to you.",
+  "finalButton": "Book Your Session"
+}

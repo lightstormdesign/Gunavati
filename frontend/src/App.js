@@ -10,6 +10,8 @@ import { seoFor } from "@/data/seo";
 // Home ships in the main bundle; every other page loads on its own and is
 // fetched in the background once Home has settled (Soleil's / Burnell's).
 const PAGES = {
+  qhht: () => import("@/pages/WhatIsQHHT"),
+  session: () => import("@/pages/Session"),
   journey: () => import("@/pages/Journey"),
   about: () => import("@/pages/About"),
   testimonials: () => import("@/pages/Testimonials"),
@@ -18,6 +20,8 @@ const PAGES = {
   questions: () => import("@/pages/Questions"),
   privacy: () => import("@/pages/Privacy"),
 };
+const WhatIsQHHT = lazy(PAGES.qhht);
+const Session = lazy(PAGES.session);
 const Journey = lazy(PAGES.journey);
 const About = lazy(PAGES.about);
 const Testimonials = lazy(PAGES.testimonials);
@@ -123,6 +127,8 @@ function Site() {
       <Suspense fallback={<div className="min-h-screen" />}>
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/what-is-qhht" element={<WhatIsQHHT />} />
+          <Route path="/session" element={<Session />} />
           <Route path="/journey" element={<Journey />} />
           <Route path="/meet-gunavati" element={<About />} />
           <Route path="/testimonials" element={<Testimonials />} />

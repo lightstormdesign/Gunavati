@@ -30,6 +30,23 @@ Base: the Soleil site (the newest in the Animated World line). It brings the Clo
 - Reduced motion: the world is replaced by a still, and all animation stops.
 - No secrets in the code. All keys go in Cloudflare (see the checklist in `DEPLOY.md`).
 
+## Positioning update (Dec 16)
+
+A clearer path for strangers, using Hormozi-style offer clarity while keeping everything she wrote:
+
+- **Welcome screen (the hook):** her rainbow portrait in an arch, with her mandala turning behind it, and **"Your Higher Self has been waiting to talk to you."** plus "Guided QHHT sessions with Gunavati, in person on Maui." The induction journey (red bird → triangle → place → cloud → cosmos) plays exactly as before.
+- **After the journey:** her headline stays, with two buttons: **Learn About QHHT** and **Her Story**.
+- **New page /what-is-qhht:** a one-sentence definition, her full "What is QHHT?" text (moved from Home, unchanged), the topics, how a session unfolds, the Dolores Cannon origin (her FAQ wording) and the in-person note. It leads to the offer.
+- **New offer page /session, "The Higher Self Session":** the promise, quick facts, what you walk away with, everything included (6 parts), three testimonials, the investment ($333–$888 sliding scale), who it's for and who it isn't, "Not sure yet? Let's talk first" (her own offer to talk beforehand), and a close with her portrait. Phones get a slim "Book" bar.
+- **Home, reorganised:** QHHT in one sentence plus the 4 steps → Meet Gunavati (now the bamboo portrait) → a client quote → the question guide and the session card → newsletter.
+- **Menu:** Home · What is QHHT? · The Session · Meet Gunavati · Testimonials · FAQ · Contact & Book. Your QHHT Journey and Preparing Your Questions are still linked from the pages and the footer.
+- **Nothing removed.** Every one of her paragraphs is still on the site, and everything new is editable at /edit (new sections: "What is QHHT?" and "The Higher Self Session").
+- **Checks:** Lighthouse mobile scores Home 92 / 100 / 100 / 92 and /session performance 100, accessibility 100. No console errors at phone or desktop sizes.
+
+**New wording written by LightStorm, for her approval:** the hook and the line under it; the session name "The Higher Self Session"; the promise; the "walk away with" outcomes; the "not the right fit" list; the "QHHT in one sentence" line. Her intake answers and testimonials were used wherever possible. No bonuses, scarcity or guarantees were added.
+
+See `docs/CINEMATIC_PLAYBOOK.md` for the plan for the portrait video and parallax world.
+
 ## From her intake (added Dec 15)
 
 - **Testimonials:** all six of her clients' testimonials are now live (Amy R., Tapomayi R., Jenn W., Sundew M., Lindsey M., Dana Dharma Devi). She has permission to use their names. They're word for word, apart from one typo fix ("My session was Gunavati was" → "My session with Gunavati was"). Each card shows the person's initials until their photo is added. A short line from Lindsey M. is featured on the Home page.
@@ -66,6 +83,10 @@ All in `docs/screenshots/`.
 
 | Page | Phone | Desktop |
 |---|---|---|
+| Welcome screen (hook) | [mobile-portal](docs/screenshots/mobile-portal.webp) | [desktop-portal](docs/screenshots/desktop-portal.webp) |
+| After the journey (2 buttons) | [mobile-hero](docs/screenshots/mobile-hero.webp) | [desktop-hero](docs/screenshots/desktop-hero.webp) |
+| What is QHHT? | [mobile-what-is-qhht](docs/screenshots/mobile-what-is-qhht.webp) | [desktop-what-is-qhht](docs/screenshots/desktop-what-is-qhht.webp) |
+| The Higher Self Session (offer) | [mobile-session](docs/screenshots/mobile-session.webp) | [desktop-session](docs/screenshots/desktop-session.webp) |
 | Opening world (stages) | [world-mobile](docs/screenshots/world-mobile.webp) | [world-desktop](docs/screenshots/world-desktop.webp) |
 | Home (below the world) | [mobile-home-below](docs/screenshots/mobile-home-below.webp) | [desktop-home-below](docs/screenshots/desktop-home-below.webp) |
 | Your QHHT Journey | [mobile-journey](docs/screenshots/mobile-journey.webp) | [desktop-journey](docs/screenshots/desktop-journey.webp) |

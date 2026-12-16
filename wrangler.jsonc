@@ -14,6 +14,8 @@
     "run_worker_first": [
       "/api/*",
       "/",
+      "/what-is-qhht", "/what-is-qhht/",
+      "/session", "/session/",
       "/journey", "/journey/",
       "/meet-gunavati", "/meet-gunavati/",
       "/testimonials", "/testimonials/",

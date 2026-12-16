@@ -11,6 +11,8 @@ import faq from "@/content/faq.json";
 import book from "@/content/book.json";
 import questions from "@/content/questions.json";
 import links from "@/content/links.json";
+import qhht from "@/content/qhht.json";
+import offer from "@/content/offer.json";
 
 export const ARTIST_NAME = "Gunavati Gobbi";
 export const SHORT_NAME = "Gunavati";
@@ -24,17 +26,27 @@ export const FAQ = faq;
 export const BOOK = book;
 export const QUESTIONS = questions;
 export const LINKS = links;
+export const QHHT = qhht;
+export const OFFER = offer;
 
 export const CONTACT_EMAIL = links.contactEmail;
 
 // The menu. `icon` names a symbol in components/site/Geometry.jsx.
+// The path a visitor takes: what QHHT is → the session (the offer) → book.
+// Your QHHT Journey and Preparing Your Questions stay linked from those
+// pages and the footer.
 export const NAV_LINKS = [
-  { to: "/", label: "Home", long: "Home / What is QHHT?", icon: "seed" },
-  { to: "/journey", label: "Your Journey", long: "Your QHHT Journey", icon: "triangle" },
+  { to: "/", label: "Home", icon: "seed" },
+  { to: "/what-is-qhht", label: "What is QHHT?", icon: "triangle" },
+  { to: "/session", label: "The Session", long: "The Higher Self Session", icon: "flower" },
   { to: "/meet-gunavati", label: "Meet Gunavati", icon: "lotus" },
   { to: "/testimonials", label: "Testimonials", icon: "vesica" },
   { to: "/faq", label: "FAQ", long: "Frequently Asked Questions", icon: "metatron" },
-  { to: "/preparing-your-questions", label: "Your Questions", long: "Preparing Your Questions", icon: "hexagram" },
+];
+// Also in the footer's Explore list
+export const MORE_LINKS = [
+  { to: "/journey", label: "Your QHHT Journey" },
+  { to: "/preparing-your-questions", label: "Preparing Your Questions" },
 ];
 export const BOOK_LINK = { to: "/book", label: "Contact & Book", icon: "sriyantra" };
 

@@ -14,7 +14,8 @@ import { prefersReducedMotion, useOffscreen } from "@/hooks/useOffscreen";
 // (SCROLL_WORLD_PLAYBOOK.md) with DesertSunset's approach of drawing every
 // layer once and only moving or fading it.
 //
-//   p 0.00  the portal: "Close your eyes… and begin", her mandala breathing
+//   p 0.00  the portal: her rainbow portrait and the hook ("Your Higher Self
+//           has been waiting to talk to you."), her mandala turning behind her
 //   p 0.06  dawn; the red bird (an ʻiʻiwi, Hawaii's scarlet honeycreeper)
 //           glides across and leads the eye
 //   p 0.24  a golden triangle of light draws itself around you
@@ -96,30 +97,35 @@ const Line = ({ lineRef, children }) => (
   </p>
 );
 
-const Hero = ({ heroRef, still = false }) => (
-  <div ref={heroRef} className={`absolute inset-0 flex items-center justify-center px-6 ${still ? "" : "pointer-events-none opacity-0"}`}>
-    <div className="pointer-events-none absolute left-1/2 top-1/2 h-[120vmin] w-[130vmin] -translate-x-1/2 -translate-y-1/2 rounded-full" style={{ background: "radial-gradient(closest-side, rgba(11,13,31,0.62), rgba(11,13,31,0.32) 55%, rgba(11,13,31,0) 100%)" }} aria-hidden />
-    <div className="relative max-w-3xl text-center">
-      <p className="font-caps text-[0.6rem] text-[var(--g-gold)] md:text-[0.7rem]">{HOME.heroKicker}</p>
-      <h1 className="font-display mt-6 text-[2.35rem] leading-[1.08] md:text-[4.4rem]">
-        {HOME.heroLines.map((l, i) => (
-          <span key={i} className={`block ${i === 2 ? "mt-2 text-[1.7rem] text-[var(--g-gold-light)] md:text-[3rem]" : ""}`}>
-            {l}
-          </span>
-        ))}
-      </h1>
-      <p className="font-script mt-6 text-[1.3rem] text-white/85 md:text-[1.7rem]">{HOME.heroSubline}</p>
-      <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
-        <Link to="/book" className="btn-gold pointer-events-auto">
-          {HOME.primaryCta}
-        </Link>
-        <Link to="/journey" className="btn-ghost pointer-events-auto">
-          {HOME.secondaryCta}
-        </Link>
+// In the moving world the hook on the portal is the page's h1; the reduced
+// motion still shows only this, so there it's the h1.
+const Hero = ({ heroRef, still = false }) => {
+  const H = still ? "h1" : "h2";
+  return (
+    <div ref={heroRef} className={`absolute inset-0 flex items-center justify-center px-6 ${still ? "" : "pointer-events-none opacity-0"}`}>
+      <div className="pointer-events-none absolute left-1/2 top-1/2 h-[120vmin] w-[130vmin] -translate-x-1/2 -translate-y-1/2 rounded-full" style={{ background: "radial-gradient(closest-side, rgba(11,13,31,0.62), rgba(11,13,31,0.32) 55%, rgba(11,13,31,0) 100%)" }} aria-hidden />
+      <div className="relative max-w-3xl text-center">
+        <p className="font-caps text-[0.6rem] text-[var(--g-gold)] md:text-[0.7rem]">{HOME.heroKicker}</p>
+        <H className="font-display mt-6 text-[2.35rem] leading-[1.08] md:text-[4.4rem]">
+          {HOME.heroLines.map((l, i) => (
+            <span key={i} className={`block ${i === 2 ? "mt-2 text-[1.7rem] text-[var(--g-gold-light)] md:text-[3rem]" : ""}`}>
+              {l}
+            </span>
+          ))}
+        </H>
+        <p className="font-script mt-6 text-[1.3rem] text-white/85 md:text-[1.7rem]">{HOME.heroSubline}</p>
+        <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          <Link to="/what-is-qhht" className="btn-gold pointer-events-auto">
+            {HOME.primaryCta}
+          </Link>
+          <Link to="/meet-gunavati" className="btn-ghost pointer-events-auto">
+            {HOME.secondaryCta}
+          </Link>
+        </div>
       </div>
     </div>
-  </div>
-);
+  );
+};
 
 const Cosmos = ({ geoRef, nebulaRef, starsRef, still }) => (
   <>
@@ -436,16 +442,24 @@ function MovingWorld() {
 
         {/* the portal */}
         <div ref={r.portal} className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center">
-          <div className="relative h-[min(64vw,40vh)] w-[min(64vw,40vh)]">
-            <div className="breathe absolute inset-[-18%] rounded-full" style={{ background: "radial-gradient(circle, rgba(245,225,180,0.35), rgba(24,140,152,0.18) 45%, rgba(11,13,31,0) 70%)" }} />
-            <img src="/images/gunavati-mandala-720.webp" srcSet="/images/gunavati-mandala-360.webp 360w, /images/gunavati-mandala-720.webp 720w" sizes="(max-width: 768px) 64vw, 40vh" alt="" className="spin-slower relative h-full w-full rounded-full" fetchpriority="high" />
+          {/* her portrait in an arch, her mandala turning behind it. (When the
+              portal video and her cutout arrive, see docs/CINEMATIC_PLAYBOOK.md.) */}
+          <div className="relative h-[min(40vh,92vw)] w-[calc(min(40vh,92vw)*0.8)]">
+            <div className="absolute left-1/2 top-[44%] aspect-square h-[132%] -translate-x-1/2 -translate-y-1/2 opacity-60" aria-hidden>
+              <div className="breathe absolute inset-[-6%] rounded-full" style={{ background: "radial-gradient(circle, rgba(245,225,180,0.32), rgba(24,140,152,0.2) 45%, rgba(11,13,31,0) 70%)" }} />
+              <img src="/images/gunavati-mandala-720.webp" srcSet="/images/gunavati-mandala-360.webp 360w, /images/gunavati-mandala-720.webp 720w" sizes="(max-width: 768px) 90vw, 60vh" alt="" className="spin-slower relative h-full w-full rounded-full" />
+            </div>
+            <div className="relative h-full w-full overflow-hidden rounded-t-full border border-[var(--g-gold)]/45 shadow-[0_30px_100px_-30px_rgba(64,208,198,0.65)]">
+              <img src="/images/gunavati-rainbow-1040.webp" srcSet="/images/gunavati-rainbow-640.webp 640w, /images/gunavati-rainbow-1040.webp 1040w" sizes="(max-width: 768px) 74vw, 32vh" alt={WORLD.portraitAlt} width="1040" height="1036" className="h-full w-full object-cover object-[46%_30%]" fetchpriority="high" />
+            </div>
           </div>
-          <p className="font-caps mt-10 text-[0.62rem] text-[var(--g-gold)] md:text-[0.7rem]">Gunavati · QHHT</p>
-          <p className="font-display mt-4 text-[2rem] leading-tight md:text-[3rem]">{WORLD.enterPrompt}</p>
-          <button type="button" onClick={() => glideTo(0.2, 6500)} className="btn-gold mt-8">
+          <p className="font-caps mt-7 text-[0.6rem] text-[var(--g-gold)] md:mt-8 md:text-[0.7rem]">{WORLD.enterKicker}</p>
+          <h1 className="font-display mt-3 max-w-[22ch] text-[1.95rem] leading-[1.12] md:text-[3.1rem]">{WORLD.enterPrompt}</h1>
+          {WORLD.enterSub && <p className="mt-3 max-w-md text-[0.98rem] text-white/70 md:text-[1.05rem]">{WORLD.enterSub}</p>}
+          <button type="button" onClick={() => glideTo(0.2, 6500)} className="btn-gold mt-6 md:mt-7">
             {WORLD.enterButton}
           </button>
-          <p className="float-cue mt-8 flex flex-col items-center text-[0.7rem] tracking-[0.2em] text-white/55 uppercase">
+          <p className="float-cue mt-5 flex flex-col items-center text-[0.68rem] tracking-[0.2em] text-white/55 uppercase md:mt-6">
             or scroll
             <ChevronDown size={18} className="mt-1" />
           </p>

@@ -1,11 +1,14 @@
 {
   "_note": "The lines that fade in during the opening journey. PLACEHOLDER wording until Gunavati sends the exact induction text.",
-  "enterPrompt": "Close your eyes… and begin",
+  "enterPrompt": "Your Higher Self has been waiting to talk to you.",
   "enterButton": "Begin the Journey",
   "skipLabel": "Skip to the site",
   "birdLine": "A red bird appears… and you follow it.",
   "triangleLine": "A triangle of light surrounds you. Here, you are protected.",
   "placeLine": "You arrive at the most beautiful place.",
   "cloudLine": "A soft cloud lifts you… floating through time and space.",
-  "arrivalLine": "And you return to Source."
+  "arrivalLine": "And you return to Source.",
+  "enterKicker": "QHHT · Quantum Healing Hypnosis · Maui",
+  "enterSub": "Guided QHHT sessions with Gunavati, in person on Maui.",
+  "portraitAlt": "Gunavati, eyes closed and palm open, beneath a rainbow on Maui"
 }
