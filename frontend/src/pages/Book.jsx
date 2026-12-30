@@ -46,7 +46,7 @@ export default function Book() {
             <h2 className="font-display text-[1.9rem] leading-tight">{BOOK.contactTitle}</h2>
             <p className="mt-3 text-white/70">{BOOK.contactText}</p>
             <div className="mt-6 flex items-center gap-4">
-              <img src="/images/gunavati-selfie-600.webp" srcSet="/images/gunavati-selfie-600.webp 600w, /images/gunavati-selfie-900.webp 900w" sizes="80px" alt="Gunavati smiling" loading="lazy" width="600" height="953" className="h-20 w-20 rounded-full border border-[var(--g-gold)]/40 object-cover object-[50%_30%]" />
+              <img src="/images/gunavati-portrait-wood-640.webp" srcSet="/images/gunavati-portrait-wood-640.webp 640w, /images/gunavati-portrait-wood-1080.webp 1080w" sizes="80px" alt="Gunavati smiling" loading="lazy" width="640" height="800" className="h-20 w-20 rounded-full border border-[var(--g-gold)]/40 object-cover object-[50%_30%]" />
               <a href={`mailto:${LINKS.contactEmail}`} className="flex items-center gap-2 text-sm text-[var(--g-gold)] hover:underline">
                 <Mail size={16} /> {LINKS.contactEmail}
               </a>

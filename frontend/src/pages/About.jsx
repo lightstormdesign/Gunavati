@@ -62,10 +62,11 @@ export default function About() {
               </li>
             ))}
           </ul>
-          <p className="font-script mx-auto mt-10 max-w-xl text-[1.4rem] text-white/85">{ABOUT.neverChangedClosing}</p>
+          <img src="/images/gunavati-portrait-white-640.webp" srcSet="/images/gunavati-portrait-white-640.webp 640w, /images/gunavati-portrait-white-1080.webp 1080w" sizes="176px" alt="Gunavati smiling, in teal" loading="lazy" width="1080" height="1350" className="mx-auto mt-12 h-44 w-44 rounded-full border border-[var(--g-gold)]/45 object-cover object-[50%_22%] shadow-[0_20px_70px_-25px_rgba(64,208,198,0.6)]" />
+          <p className="font-script mx-auto mt-8 max-w-xl text-[1.4rem] text-white/85">{ABOUT.neverChangedClosing}</p>
           <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <Link to="/book" className="btn-gold">Book a Session</Link>
-            <Link to="/journey" className="btn-ghost">Your QHHT Journey</Link>
+            <Link to="/session" className="btn-gold">The Higher Self Session</Link>
+            <Link to="/what-is-qhht" className="btn-ghost">What is QHHT?</Link>
           </div>
         </Reveal>
       </section>

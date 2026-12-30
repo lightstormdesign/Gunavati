@@ -227,7 +227,7 @@ export default function Session() {
       {/* Talk first */}
       <section className="px-6 py-12" aria-labelledby="talk">
         <Reveal className="mx-auto flex max-w-4xl flex-col items-center gap-7 rounded-3xl border border-[var(--g-teal)]/30 bg-[var(--g-teal)]/[0.06] p-8 text-center md:flex-row md:p-10 md:text-left">
-          <img src="/images/gunavati-selfie-600.webp" srcSet="/images/gunavati-selfie-600.webp 600w, /images/gunavati-selfie-900.webp 900w" sizes="112px" alt="Gunavati smiling" loading="lazy" width="600" height="953" className="h-28 w-28 shrink-0 rounded-full border border-[var(--g-gold)]/40 object-cover object-[50%_30%]" />
+          <img src="/images/gunavati-portrait-wood-640.webp" srcSet="/images/gunavati-portrait-wood-640.webp 640w, /images/gunavati-portrait-wood-1080.webp 1080w" sizes="112px" alt="Gunavati smiling" loading="lazy" width="640" height="800" className="h-28 w-28 shrink-0 rounded-full border border-[var(--g-gold)]/40 object-cover object-[50%_30%]" />
           <div className="flex-1">
             <h2 id="talk" className="font-display text-[1.9rem] leading-tight md:text-[2.2rem]">
               {OFFER.talkTitle}
@@ -248,7 +248,7 @@ export default function Session() {
               <FlowerOfLife className="spin-slower h-full w-full" strokeWidth={0.4} />
             </div>
             <div className="relative overflow-hidden rounded-t-full border border-[var(--g-line)]">
-              <img src="/images/gunavati-rainbow-640.webp" srcSet="/images/gunavati-rainbow-640.webp 640w, /images/gunavati-rainbow-1040.webp 1040w" sizes="(max-width: 768px) 80vw, 384px" alt="Gunavati, eyes closed and palm open, beneath a rainbow on Maui" loading="lazy" width="1040" height="1036" className="aspect-[4/5] w-full object-cover object-[50%_35%]" />
+              <img src="/images/gunavati-portrait-white-640.webp" srcSet="/images/gunavati-portrait-white-640.webp 640w, /images/gunavati-portrait-white-1080.webp 1080w" sizes="(max-width: 768px) 80vw, 384px" alt="Gunavati smiling, in teal" loading="lazy" width="1080" height="1350" className="aspect-[4/5] w-full object-cover object-[50%_20%]" />
             </div>
           </Reveal>
           <Reveal delay={0.1} className="text-center md:text-left">

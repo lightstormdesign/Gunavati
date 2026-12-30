@@ -64,7 +64,7 @@ See `docs/CINEMATIC_PLAYBOOK.md` for the plan for the portrait video and paralla
 | 2 | **Photos of each testimonial client** (she offered them) | /edit → Testimonials → each person's photo | Initials |
 | 3 | **Approve the two new About chapters**, which were lightly shaped from her intake answers | /edit → Meet Gunavati | Live |
 | 4 | **Footer note wording** (added by us): *"QHHT is a guided exploration of consciousness. It is not a substitute for medical or psychological care."* | /edit → Links & Contact | Live. Please confirm |
-| 5 | **More photos** (Maui, her session space). The intake's photos were the same four we already had | `frontend/public/images/` | Bamboo portrait, selfie, rainbow, mandala art |
+| 5 | **More photos** (Maui, her session space). The intake's photos were the same four we already had | `frontend/public/images/` | Bamboo portrait, rainbow, mandala art, plus her two Dec 30 portraits (wood wall, white wall). She said these two plus the bamboo are her favourites. The old teal selfie and her Dec 26 take are retired |
 | 6 | The privacy notes document she mentioned ("I have included that in the document that I will send") | — | Not received |
 | 7 | A booking tool later, if she wants one | /edit → Contact & Book → Booking embed link | Email request form, as she asked |
 | 8 | **Domain:** she wants **gunavati.com**. Check it's available and buy it in her name | `DEPLOY.md` step 5 | — |
